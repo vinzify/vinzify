@@ -130,6 +130,28 @@ def hero(theme):
     svg.save(f"profile-hero-{theme}.svg")
 
 
+def pipedm(theme):
+    svg = SVG(960, 224, "PipeDM — Ban-Safe 6-Inbox Social DM CRM & Remote MCP",
+              "Passive 6-inbox social DM sales pipeline sidebar for Chrome and Edge paired with a 24/7 PC-off Remote MCP server.", theme)
+    c = svg.c
+    svg.frame()
+    svg.text(30, 34, "00 / CURRENTLY SHIPPING", 11, c["accent"], "mono", 0.4)
+    svg.text(30, 102, "PipeDM", 54, c["ink"], "display")
+    svg.text(32, 140, "6-inbox DM pipeline CRM & Remote MCP.", 19, c["muted"])
+    svg.line(32, 177, 60, 177, c["mint"], 3)
+    svg.text(76, 182, "CHROME / EDGE / MCP / CLOUDFLARE", 11, c["muted"], "mono", 0.3)
+    svg.rect(583, 34, 344, 158, c["panel"], 8, c["line"])
+    svg.circle(600, 51, 3, c["coral"])
+    svg.circle(613, 51, 3, c["accent"])
+    svg.circle(626, 51, 3, c["mint"])
+    svg.text(601, 85, "$ npx -y pipedm-mcp", 15, c["ink"], "mono")
+    svg.text(601, 111, "pipedm.com/mcp (11 tools)", 12, c["muted"], "mono")
+    svg.rect(596, 123, 317, 25, c["line"], 3)
+    svg.text(605, 140, "> IG  LI  WA  X  FB  TT", 12, c["mint"], "mono")
+    svg.text(605, 171, "  403 human-only send gate", 12, c["muted"], "mono")
+    svg.save(f"project-pipedm-{theme}.svg")
+
+
 def session_hub(theme):
     svg = SVG(960, 224, "Agent Session Hub",
               "An open-source Rust session browser for Codex CLI, Claude Code, OpenCode, and Google Antigravity CLI. Terminal illustration with fictional sessions.", theme)
@@ -212,6 +234,7 @@ def desktop_project(name, theme):
 
 for theme in THEMES:
     hero(theme)
+    pipedm(theme)
     aillowance(theme)
     session_hub(theme)
     desktop_project("gitpop", theme)

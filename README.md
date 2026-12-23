@@ -7,17 +7,38 @@
 <h3 align="center">Senior UX/UI &amp; Product Designer · Creative Technologist</h3>
 
 <p align="center">
-  Financial products · B2B workflows · AI-assisted prototypes<br />
+  Financial products · B2B workflows · Interactive prototypes · MCP<br />
   <strong>Sicily, Italy</strong> &nbsp; / &nbsp; Remote Europe &nbsp; / &nbsp; Open to remote contracts
 </p>
 
 <p align="center">
   <a href="https://www.vcreative.it/"><strong>VIEW PORTFOLIO ↗</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://pipedm.com/go/gh-mcp"><strong>PIPEDM ↗</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://x.com/vinzify"><strong>X / @VINZIFY ↗</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="mailto:vinzify@gmail.com"><strong>LET'S TALK ↗</strong></a>
 </p>
 
 I design the interface, build the prototype, and work through the details that make it useful. My projects sit between product design, creative coding, and practical AI tools — from navigating coding histories to keeping AI usage visible.
+
+## Currently shipping
+
+<a href="https://pipedm.com/go/gh-mcp">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-pipedm-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/project-pipedm-light.svg" />
+    <img src="assets/project-pipedm-dark.svg" alt="PipeDM — ban-safe 6-inbox social DM sales pipeline CRM and 24/7 Remote MCP server." width="100%" />
+  </picture>
+</a>
+
+**PipeDM** is a ban-safe CRM sidebar living inside **Instagram, LinkedIn (Messaging &amp; Sales Navigator), WhatsApp Web, X, Messenger, and TikTok** DMs, paired with a 24/7 PC-off Remote MCP server (`npx -y pipedm-mcp`) and a human-only send gate (`403` on automated agent sends).
+
+[Explore PipeDM →](https://pipedm.com/go/gh-mcp) &nbsp;·&nbsp; [PipeDM Remote MCP](https://github.com/vinzify/pipedm-mcp) &nbsp;·&nbsp; [Chrome Web Store](https://chromewebstore.google.com/detail/jdbfncbaiccpnijakheekckikajkndhg) &nbsp;·&nbsp; [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/haolhdmbdjblddhldmpmmpeacbohlkpj)
+
+[![PipeDM Remote MCP score on Glama](https://glama.ai/mcp/servers/vinzify/pipedm-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vinzify/pipedm-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vinzify-pipedm-mcp-51908a93/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vinzify-pipedm-mcp-51908a93)
 
 ## Open-sourced projects
 
@@ -54,10 +75,10 @@ The Antigravity integration was selected for the [XERJ Corpus Hub](https://hub.x
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/project-gitpop-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/project-gitpop-light.svg" />
-          <img src="assets/project-gitpop-dark.svg" alt="GitPop — a cross-platform Git workbench with optional AI-assisted commit messages." width="100%" />
+          <img src="assets/project-gitpop-dark.svg" alt="GitPop — a cross-platform Git workbench with optional AI commit messages." width="100%" />
         </picture>
       </a>
-      <p>A cross-platform Git workbench for reviewing diffs, choosing files, and committing or pushing deliberately. Optional AI-assisted commit messages. Version 1.5 is available as a preview.</p>
+      <p>A cross-platform Git workbench for reviewing diffs, choosing files, and committing or pushing deliberately. Optional AI commit messages. Version 1.5 is available as a preview.</p>
       <a href="https://github.com/vinzify/gitpop"><strong>Explore GitPop →</strong></a>
     </td>
     <td width="50%" valign="top">
@@ -83,6 +104,8 @@ I contributed **orrery**, a configurable solar-system scene rendered in terminal
 | Pull request | Contribution | Status |
 | --- | --- | --- |
 | [phlx0/drift #33](https://github.com/phlx0/drift/pull/33) | Added the orrery scene | Merged · March 2026 |
+| [TensorBlock/awesome-mcp-servers #11728](https://github.com/TensorBlock/awesome-mcp-servers/pull/11728) | Added PipeDM Remote MCP to Marketing, Sales & CRM | Merged · Dec 2026 |
+| [Sagargupta16/awesome-mcp-servers #1676](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1676) | Added PipeDM Remote MCP to Marketing & Analytics | Merged · Dec 2026 |
 
 ## Toolkit
 
@@ -90,7 +113,7 @@ I contributed **orrery**, a configurable solar-system scene rendered in terminal
 | --- | --- |
 | UX/UI · interaction flows · product prototypes | React · Next.js · TypeScript · Tailwind CSS |
 | Figma · Adobe Creative Suite · Rive | Tauri · Rust · Python · GitHub Actions |
-| AI-assisted prototyping · ComfyUI | React Native · Expo · Ollama |
+| Rapid prototyping · ComfyUI | React Native · Expo · Ollama |
 
 <details>
 <summary><strong>A little activity, a little play</strong> — contribution graph</summary>
