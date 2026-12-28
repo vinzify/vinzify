@@ -101,12 +101,12 @@ The Antigravity integration was selected for the [XERJ Corpus Hub](https://hub.x
 
 I contributed **orrery**, a configurable solar-system scene rendered in terminal braille characters, with planetary trails, asteroid and UFO flybys, documentation, and regression tests.
 
-| Pull request | Contribution | Status |
-| --- | --- | --- |
-| [phlx0/drift #33](https://github.com/phlx0/drift/pull/33) | Added the orrery scene | Merged · March 2026 |
-| [TensorBlock/awesome-mcp-servers #11728](https://github.com/TensorBlock/awesome-mcp-servers/pull/11728) | Added PipeDM Remote MCP to Marketing, Sales & CRM | Merged · Dec 2026 |
-| [Sagargupta16/awesome-mcp-servers #1676](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1676) | Added PipeDM Remote MCP to Marketing & Analytics | Merged · Dec 2026 |
-| [picogeeks/blip #69](https://github.com/picogeeks/blip/pull/69) | Kept run notes editable when saving fails | Merged · Dec 2026 |
+| Merged PR | Contribution |
+| --- | --- |
+| [phlx0/drift #33](https://github.com/phlx0/drift/pull/33) | Added the orrery scene |
+| [TensorBlock/awesome-mcp-servers #11728](https://github.com/TensorBlock/awesome-mcp-servers/pull/11728) | Added PipeDM Remote MCP to Marketing, Sales & CRM |
+| [Sagargupta16/awesome-mcp-servers #1676](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1676) | Added PipeDM Remote MCP to Marketing & Analytics |
+| [picogeeks/blip #69](https://github.com/picogeeks/blip/pull/69) | Kept run notes editable when saving fails |
 
 ## Toolkit
 
