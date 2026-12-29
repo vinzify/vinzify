@@ -108,6 +108,7 @@ I contributed **orrery**, a configurable solar-system scene rendered in terminal
 | [Sagargupta16/awesome-mcp-servers #1676](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1676) | Added PipeDM Remote MCP to Marketing & Analytics |
 | [picogeeks/blip #69](https://github.com/picogeeks/blip/pull/69) | Kept run notes editable when saving fails |
 | [parthkhxndelwal/whats-rs #85](https://github.com/parthkhxndelwal/whats-rs/pull/85) | Let users hear message alerts without showing banners |
+| [stormhop/kurlo #109](https://github.com/stormhop/kurlo/pull/109) | Kept the selected command visible after filtering |
 
 ## Toolkit
 
