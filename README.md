@@ -107,24 +107,13 @@ The Antigravity integration was selected for the [XERJ Corpus Hub](https://hub.x
 | [huntabyte/&#8203;bits-ui #2408](https://github.com/huntabyte/bits-ui/pull/2408) | Stopped pastes from changing read-only PIN fields | [![bits-ui stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fhuntabyte%2Fbits-ui&query=%24.stargazers_count&style=flat&label=%E2%98%85&color=294f40&labelColor=f8c86c)](https://github.com/huntabyte/bits-ui) |
 | [unovue/&#8203;reka-ui #3738](https://github.com/unovue/reka-ui/pull/3738) | Kept separators from counting as pasted tags | [![reka-ui stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Funovue%2Freka-ui&query=%24.stargazers_count&style=flat&label=%E2%98%85&color=294f40&labelColor=f8c86c)](https://github.com/unovue/reka-ui) |
 
-## Toolkit
-
-| Design & creative | Engineering & prototyping |
-| --- | --- |
-| UX/UI · interaction flows · product prototypes | React · Next.js · TypeScript · Tailwind CSS |
-| Figma · Adobe Creative Suite · Rive | Tauri · Rust · Python · GitHub Actions |
-| Rapid prototyping · ComfyUI | React Native · Expo · Ollama |
-
-<details>
-<summary><strong>A little activity, a little play</strong> — contribution graph</summary>
+## A little activity, a little play
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vinzify/vinzify/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vinzify/vinzify/output/github-snake.svg" />
   <img alt="Animated contribution activity graph" src="https://raw.githubusercontent.com/vinzify/vinzify/output/github-snake.svg" width="100%" />
 </picture>
-
-</details>
 
 ---
 
