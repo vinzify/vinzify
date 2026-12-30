@@ -105,6 +105,7 @@ The Antigravity integration was selected for the [XERJ Corpus Hub](https://hub.x
 | [stormhop/kurlo #109](https://github.com/stormhop/kurlo/pull/109) | Kept the selected command visible after filtering |
 | [HerRei/local-upscale #328](https://github.com/HerRei/local-upscale/pull/328/commits/a75ee9cc23e00a46a974d0911f7704334364db68) | Showed the active engine and download size on first run |
 | [huntabyte/bits-ui #2408](https://github.com/huntabyte/bits-ui/pull/2408) | Stopped pastes from changing read-only PIN fields |
+| [unovue/reka-ui #3738](https://github.com/unovue/reka-ui/pull/3738) | Kept separators from counting as pasted tags |
 
 ## Toolkit
 
