@@ -97,10 +97,6 @@ The Antigravity integration was selected for the [XERJ Corpus Hub](https://hub.x
 
 ## Open-source contributions
 
-### [drift](https://github.com/phlx0/drift) · terminal screensaver
-
-I contributed **orrery**, a configurable solar-system scene rendered in terminal braille characters, with planetary trails, asteroid and UFO flybys, documentation, and regression tests.
-
 | Merged PR | Contribution |
 | --- | --- |
 | [phlx0/drift #33](https://github.com/phlx0/drift/pull/33) | Added the orrery scene |
