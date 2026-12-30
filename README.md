@@ -107,6 +107,7 @@ I contributed **orrery**, a configurable solar-system scene rendered in terminal
 | [picogeeks/blip #69](https://github.com/picogeeks/blip/pull/69) | Kept run notes editable when saving fails |
 | [parthkhxndelwal/whats-rs #85](https://github.com/parthkhxndelwal/whats-rs/pull/85) | Let users hear message alerts without showing banners |
 | [stormhop/kurlo #109](https://github.com/stormhop/kurlo/pull/109) | Kept the selected command visible after filtering |
+| [HerRei/local-upscale #328](https://github.com/HerRei/local-upscale/pull/328/commits/a75ee9cc23e00a46a974d0911f7704334364db68) | Showed the active engine and download size on first run |
 
 ## Toolkit
 
